@@ -1,0 +1,24 @@
+
+# Compiled files
+*.o
+*.a
+*.exe
+*.out
+antenas
+
+# IDE settings
+.vscode/
+.vs/
+
+# Build directories
+build/
+Debug/
+Release/
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
