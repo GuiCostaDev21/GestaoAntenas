@@ -1,0 +1,6 @@
+
+html/** linguist-generated=true
+latex/** linguist-generated=true
+
+*.c linguist-language=C
+*.h linguist-language=C
